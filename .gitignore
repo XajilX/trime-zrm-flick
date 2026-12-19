@@ -1,0 +1,15 @@
+# Deployment artifacts
+/release.zip
+/.release.zip.tmp
+/*.gram
+
+# Trime per-device data
+/build/
+/sync/
+/installation.yaml
+/user.yaml
+/*.userdb/
+/*.userdb.txt
+/lua/input_stats.lua
+/dicts/user_custom_noTone.dict.yaml
+/dicts/user_exportFrombaidu_noTone.dict.yaml

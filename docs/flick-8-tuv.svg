@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="422" viewBox="0 0 720 422" role="img" aria-labelledby="title desc">
+  <title id="title">tuv（8） 的四向划动与点按</title>
+  <desc id="desc">中央的 tuv（8） 键可直接点按，声母匹配 t、sh、zh，韵母匹配 ue、u、v。左划为 t 或 ue，上划为 sh 或 u，右划为 zh 或 v，下划直接输入数字 8。</desc>
+  <rect x="1" y="1" width="718" height="420" rx="23" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="216" y="118" width="288" height="187" rx="21" fill="#ffffff" stroke="#93b6ef" stroke-width="2"/>
+  <g fill="none" stroke="#215db1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 102V66m-9 10 9-10 9 10"/>
+    <path d="M195 210H128m10-9-10 9 10 9"/>
+    <path d="M525 210h67m-10-9 10 9-10 9"/>
+    <path d="M360 320v36m-9-10 9 10 9-10"/>
+  </g>
+  <g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" text-anchor="middle">
+    <g fill="#194d98" font-size="17" font-weight="650">
+      <text x="302" y="43">上划</text>
+      <text x="104" y="159">左划</text>
+      <text x="616" y="159">右划</text>
+      <text x="306" y="390">下划</text>
+    </g>
+    <g fill="#17243a" font-size="27" font-weight="650">
+      <text x="387" y="44">sh / u</text>
+      <text x="104" y="191">t / ue</text>
+      <text x="616" y="191">zh / v</text>
+      <text x="385" y="391">数字 8</text>
+    </g>
+    <text x="360" y="154" fill="#17243a" font-size="33" font-weight="700">tuv</text>
+    <text x="360" y="178" fill="#17243a" font-size="22" font-weight="650">8</text>
+    <text x="360" y="198" fill="#475569" font-size="13">月·诗·知追</text>
+    <path d="M244 209h232" stroke="#dbe5ef"/>
+    <text x="360" y="234" fill="#194d98" font-size="21" font-weight="700">点按匹配整组</text>
+    <g fill="#17243a" font-size="22">
+      <text x="360" y="262">声母  t / sh / zh</text>
+      <text x="360" y="288">韵母  ue / u / v</text>
+    </g>
+  </g>
+</svg>

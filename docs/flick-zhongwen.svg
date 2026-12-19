@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" width="720" height="296" role="img" aria-labelledby="title desc">
+  <title id="title">两划打出「装」</title>
+  <desc id="desc">第一击从 tuv（8）的键心向右划，选 v，对应声母 zh。第二击从 def（3）的键心向左划，选 d，对应韵母 uang。</desc>
+  <rect x="1" y="1" width="718" height="294" rx="23" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <g font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif" text-anchor="middle">
+    <rect x="18" y="18" width="330" height="205" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="372" y="18" width="330" height="205" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <g fill="#17243a" font-size="24" font-weight="650">
+      <text x="183" y="54">第一击 · 选声母</text>
+      <text x="537" y="54">第二击 · 选韵母</text>
+    </g>
+    <rect x="87" y="73" width="192" height="88" rx="13" fill="#eaf2ff" stroke="#93b6ef"/>
+    <rect x="441" y="73" width="192" height="88" rx="13" fill="#e4f6f0" stroke="#8ecab8"/>
+    <g fill="#17243a" font-size="29" font-weight="700">
+      <text x="183" y="103">tuv</text>
+      <text x="183" y="129" font-size="21">8</text>
+      <text x="183" y="150" font-size="13" fill="#475569">月·诗·知追</text>
+      <text x="537" y="103">def</text>
+      <text x="537" y="129" font-size="21">3</text>
+      <text x="537" y="150" font-size="13" fill="#475569">江光·恩</text>
+    </g>
+    <circle cx="217" cy="120" r="5" fill="#215db1"/>
+    <path d="M217 120H258m-10-8 10 8-10 8" fill="none" stroke="#215db1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="503" cy="120" r="5" fill="#087758"/>
+    <path d="M503 120H462m10-8-10 8 10 8" fill="none" stroke="#087758" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="183" y="197" fill="#194d98" font-size="24" font-weight="650">右划 v → zh</text>
+    <text x="537" y="197" fill="#08644b" font-size="24" font-weight="650">左划 d → uang</text>
+    <rect x="18" y="237" width="684" height="41" rx="12" fill="#17243a"/>
+    <text x="360" y="265" fill="#ffffff" font-size="23" font-weight="650">zh + uang → 装</text>
+  </g>
+</svg>
